@@ -5,7 +5,7 @@
   "fails": 0,
   "initialized": true,
   "last_count": 14,
-  "last_ok": "2026-12-17T15:10:56+00:00"
+  "last_ok": "2026-12-17T19:20:56+00:00"
  },
  "bambuser": {
   "alerted": false,
@@ -13,7 +13,7 @@
   "fails": 0,
   "initialized": true,
   "last_count": 3,
-  "last_ok": "2026-12-17T15:10:56+00:00"
+  "last_ok": "2026-12-17T19:20:56+00:00"
  },
  "bokio": {
   "alerted": false,
@@ -21,7 +21,7 @@
   "fails": 0,
   "initialized": true,
   "last_count": 3,
-  "last_ok": "2026-12-17T15:10:56+00:00"
+  "last_ok": "2026-12-17T19:20:56+00:00"
  },
  "cint": {
   "alerted": false,
@@ -29,15 +29,16 @@
   "fails": 0,
   "initialized": true,
   "last_count": 0,
-  "last_ok": "2026-12-17T15:10:56+00:00"
+  "last_ok": "2026-12-17T19:20:56+00:00"
  },
  "earlycareers": {
   "alerted": false,
   "data": {},
-  "fails": 0,
+  "fails": 1,
   "initialized": true,
   "last_count": 303,
-  "last_ok": "2026-12-17T14:52:54+00:00"
+  "last_error": "HTTPStatusError: Server error '500 Internal Server Error' for url 'https://earlycareers.fabifont.dev/api/jobs/advanced?location=sweden&location=stockholm&page=1&limit=100'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500",
+  "last_ok": "2026-12-17T18:22:56+00:00"
  },
  "epidemicsound": {
   "alerted": false,
@@ -45,18 +46,17 @@
   "fails": 0,
   "initialized": true,
   "last_count": 33,
-  "last_ok": "2026-12-17T15:10:56+00:00"
+  "last_ok": "2026-12-17T19:20:56+00:00"
  },
  "ericsson": {
   "alerted": false,
   "data": {
    "full_fetch_done": true
   },
-  "fails": 1,
+  "fails": 0,
   "initialized": true,
   "last_count": 20,
-  "last_error": "ConnectError: ",
-  "last_ok": "2026-12-17T15:08:53+00:00"
+  "last_ok": "2026-12-17T19:20:56+00:00"
  },
  "funnel": {
   "alerted": false,
@@ -64,7 +64,7 @@
   "fails": 0,
   "initialized": true,
   "last_count": 10,
-  "last_ok": "2026-12-17T15:10:56+00:00"
+  "last_ok": "2026-12-17T19:20:56+00:00"
  },
  "ifs": {
   "alerted": false,
@@ -72,26 +72,26 @@
   "fails": 0,
   "initialized": true,
   "last_count": 237,
-  "last_ok": "2026-12-17T15:10:56+00:00"
+  "last_ok": "2026-12-17T19:20:56+00:00"
  },
  "jobstream": {
   "alerted": false,
   "data": {
-   "cursor": "2026-12-17T15:10:43.914635+00:00"
+   "cursor": "2026-12-17T19:20:53.487765+00:00"
   },
   "fails": 0,
   "initialized": true,
-  "last_count": 347,
-  "last_ok": "2026-12-17T15:10:53+00:00"
+  "last_count": 40,
+  "last_ok": "2026-12-17T19:20:56+00:00"
  },
  "king": {
   "alerted": false,
   "data": {},
-  "fails": 6,
+  "fails": 2,
   "initialized": true,
-  "last_count": 3,
+  "last_count": 2,
   "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://xboxgaming.wd1.myworkdayjobs.com/wday/cxs/xboxgaming/King_External_Careers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
-  "last_ok": "2026-12-17T14:58:53+00:00"
+  "last_ok": "2026-12-17T19:16:56+00:00"
  },
  "klarna": {
   "alerted": false,
@@ -99,7 +99,7 @@
   "fails": 0,
   "initialized": true,
   "last_count": 96,
-  "last_ok": "2026-12-17T15:10:56+00:00"
+  "last_ok": "2026-12-17T19:20:56+00:00"
  },
  "kognity": {
   "alerted": false,
@@ -107,23 +107,23 @@
   "fails": 0,
   "initialized": true,
   "last_count": 3,
-  "last_ok": "2026-12-17T15:10:56+00:00"
+  "last_ok": "2026-12-17T19:20:56+00:00"
  },
  "legora": {
   "alerted": false,
   "data": {},
   "fails": 0,
   "initialized": true,
-  "last_count": 326,
-  "last_ok": "2026-12-17T15:10:56+00:00"
+  "last_count": 325,
+  "last_ok": "2026-12-17T19:22:43+00:00"
  },
  "lovable": {
   "alerted": false,
   "data": {},
   "fails": 0,
   "initialized": true,
-  "last_count": 79,
-  "last_ok": "2026-12-17T15:10:56+00:00"
+  "last_count": 78,
+  "last_ok": "2026-12-17T19:20:56+00:00"
  },
  "mentimeter": {
   "alerted": false,
@@ -131,7 +131,7 @@
   "fails": 0,
   "initialized": true,
   "last_count": 17,
-  "last_ok": "2026-12-17T15:10:56+00:00"
+  "last_ok": "2026-12-17T19:20:56+00:00"
  },
  "microsoft": {
   "alerted": false,
@@ -141,7 +141,7 @@
   "fails": 0,
   "initialized": true,
   "last_count": 10,
-  "last_ok": "2026-12-17T15:02:54+00:00"
+  "last_ok": "2026-12-17T19:12:56+00:00"
  },
  "mynewsdesk": {
   "alerted": false,
@@ -149,7 +149,7 @@
   "fails": 0,
   "initialized": true,
   "last_count": 4,
-  "last_ok": "2026-12-17T15:10:56+00:00"
+  "last_ok": "2026-12-17T19:20:56+00:00"
  },
  "netlight": {
   "alerted": false,
@@ -157,7 +157,7 @@
   "fails": 0,
   "initialized": true,
   "last_count": 41,
-  "last_ok": "2026-12-17T15:10:56+00:00"
+  "last_ok": "2026-12-17T19:20:56+00:00"
  },
  "paradox": {
   "alerted": false,
@@ -165,7 +165,7 @@
   "fails": 0,
   "initialized": true,
   "last_count": 7,
-  "last_ok": "2026-12-17T15:10:56+00:00"
+  "last_ok": "2026-12-17T19:20:56+00:00"
  },
  "polestar": {
   "alerted": false,
@@ -173,7 +173,7 @@
   "fails": 0,
   "initialized": true,
   "last_count": 15,
-  "last_ok": "2026-12-17T15:10:56+00:00"
+  "last_ok": "2026-12-17T19:20:56+00:00"
  },
  "qliro": {
   "alerted": false,
@@ -181,7 +181,7 @@
   "fails": 0,
   "initialized": true,
   "last_count": 11,
-  "last_ok": "2026-12-17T15:10:56+00:00"
+  "last_ok": "2026-12-17T19:20:56+00:00"
  },
  "quinyx": {
   "alerted": false,
@@ -189,15 +189,15 @@
   "fails": 0,
   "initialized": true,
   "last_count": 10,
-  "last_ok": "2026-12-17T15:10:56+00:00"
+  "last_ok": "2026-12-17T19:20:56+00:00"
  },
  "saab": {
   "alerted": false,
   "data": {},
   "fails": 0,
   "initialized": true,
-  "last_count": 667,
-  "last_ok": "2026-12-17T15:10:56+00:00"
+  "last_count": 680,
+  "last_ok": "2026-12-17T19:20:56+00:00"
  },
  "scania": {
   "alerted": false,
@@ -205,7 +205,7 @@
   "fails": 0,
   "initialized": true,
   "last_count": 27,
-  "last_ok": "2026-12-17T15:10:56+00:00"
+  "last_ok": "2026-12-17T19:20:56+00:00"
  },
  "seb": {
   "alerted": false,
@@ -213,15 +213,15 @@
   "fails": 0,
   "initialized": true,
   "last_count": 128,
-  "last_ok": "2026-12-17T15:10:56+00:00"
+  "last_ok": "2026-12-17T19:22:43+00:00"
  },
  "sectra": {
   "alerted": false,
   "data": {},
   "fails": 0,
   "initialized": true,
-  "last_count": 57,
-  "last_ok": "2026-12-17T15:10:56+00:00"
+  "last_count": 58,
+  "last_ok": "2026-12-17T19:20:56+00:00"
  },
  "spotify": {
   "alerted": false,
@@ -229,15 +229,15 @@
   "fails": 0,
   "initialized": true,
   "last_count": 0,
-  "last_ok": "2026-12-17T15:10:56+00:00"
+  "last_ok": "2026-12-17T19:20:56+00:00"
  },
  "storytel": {
   "alerted": false,
   "data": {},
   "fails": 0,
   "initialized": true,
-  "last_count": 2,
-  "last_ok": "2026-12-17T15:10:56+00:00"
+  "last_count": 5,
+  "last_ok": "2026-12-17T19:20:56+00:00"
  },
  "thehub": {
   "alerted": false,
@@ -245,7 +245,7 @@
   "fails": 0,
   "initialized": true,
   "last_count": 45,
-  "last_ok": "2026-12-17T15:10:56+00:00"
+  "last_ok": "2026-12-17T19:22:43+00:00"
  },
  "tibber": {
   "alerted": false,
@@ -253,7 +253,7 @@
   "fails": 0,
   "initialized": true,
   "last_count": 9,
-  "last_ok": "2026-12-17T15:10:56+00:00"
+  "last_ok": "2026-12-17T19:20:56+00:00"
  },
  "truecaller": {
   "alerted": false,
@@ -261,7 +261,7 @@
   "fails": 0,
   "initialized": true,
   "last_count": 38,
-  "last_ok": "2026-12-17T15:10:56+00:00"
+  "last_ok": "2026-12-17T19:20:56+00:00"
  },
  "trustly": {
   "alerted": false,
@@ -269,7 +269,7 @@
   "fails": 0,
   "initialized": true,
   "last_count": 44,
-  "last_ok": "2026-12-17T15:10:56+00:00"
+  "last_ok": "2026-12-17T19:20:56+00:00"
  },
  "voi": {
   "alerted": false,
@@ -277,14 +277,14 @@
   "fails": 0,
   "initialized": true,
   "last_count": 86,
-  "last_ok": "2026-12-17T15:10:56+00:00"
+  "last_ok": "2026-12-17T19:20:56+00:00"
  },
  "wolt": {
   "alerted": false,
   "data": {},
   "fails": 0,
   "initialized": true,
-  "last_count": 198,
-  "last_ok": "2026-12-17T15:10:56+00:00"
+  "last_count": 195,
+  "last_ok": "2026-12-17T19:20:56+00:00"
  }
 }
